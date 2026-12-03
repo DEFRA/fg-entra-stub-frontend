@@ -82,6 +82,10 @@ docker run -p 3010:3010 fg-entra-stub-frontend
 docker compose up --build -d
 ```
 
+## Contributing
+
+Before opening a PR, read [CONTRIBUTING.md](CONTRIBUTING.md) for the sensitive-data review checklist, reviewer guidance, and safe use of AI assistants.
+
 ## Licence
 
 THIS INFORMATION IS LICENSED UNDER THE CONDITIONS OF THE OPEN GOVERNMENT LICENCE found at:
